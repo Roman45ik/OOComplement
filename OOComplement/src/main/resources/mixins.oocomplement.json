@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.oocomplement.mixin",
+  "refmap": "mixins.oocomplement.refmap.json",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "item.MixinCanteenNoOverfill",
+    "item.MixinDragonCanteenNoOverfill",
+    "item.MixinItemPotionWater",
+    "raincollector.MixinRainCollector",
+    "simpledifficulty.MixinTemperatureCapability",
+    "thirst.MixinEntityPlayerSprint",
+    "thirst.MixinThirstCapabilitySprintThreshold",
+    "torch.MixinBlockRealisticTorch"
+  ],
+  "client": [],
+  "server": []
+}
